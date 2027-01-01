@@ -1,0 +1,4 @@
+# False positive: 4Zk7SIxVKRO82BxyFIAjlw is boat.dev's own Ahrefs
+# Analytics site key (analytics.ahrefs.com), a public site identifier that
+# their production bundle ships to every visitor. Not a credential.
+boat.dev/_next/static/chunks/0kkif9r3ergj8.js:generic-api-key:1
